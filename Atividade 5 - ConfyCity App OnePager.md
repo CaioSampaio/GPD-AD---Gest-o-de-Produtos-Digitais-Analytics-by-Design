@@ -6,7 +6,7 @@
 
 ## 1. Visão Geral do Produto
 
-O ConfyCity App é um aplicativo que sugere rotas de transporte público considerando conforto e duração, e informa as condições do trajeto. Ele busca ajudar passageiros que não encontram informações suficientes sobre lotação e situação do transporte a escolher uma viagem mais confortável e segura.
+O ConfyCity App é um aplicativo para planejar deslocamentos no transporte público com mais previsibilidade, conforto e informação sobre o trajeto. Ele ajuda passageiros a comparar rotas, consultar ocorrências e organizar viagens em situações de lotação e instabilidade.
 
 ## 2. O Problema
 
@@ -16,7 +16,7 @@ Lotação, desconforto físico e falta de informações confiáveis sobre o tran
 
 ## 3. A Solução
 
-O aplicativo reúne sugestões de rotas orientadas ao conforto e informações sobre a situação do transporte, para apoiar decisões considerando mais do que apenas a rapidez. A proposta de valor é dar ao passageiro mais previsibilidade e opções para escolher como e quando viajar; a capacidade de fornecer estimativas confiáveis de lotação permanece uma hipótese a validar.
+O aplicativo reúne planejamento de rotas, alertas, relatórios colaborativos e recursos de uso contextual em uma única experiência. A proposta de valor é permitir que o passageiro encontre alternativas, acompanhe a situação das linhas e prepare deslocamentos mais adequados às suas necessidades.
 
 ## 4. Persona
 
@@ -26,13 +26,6 @@ O aplicativo reúne sugestões de rotas orientadas ao conforto e informações s
 
 ## 5. Features
 
-- **Rotas por conforto e duração:** compara alternativas considerando atributos como lotação e chance de viajar sentado, ajudando o passageiro a ponderar o tempo adicional.
-- **Situação do transporte:** informa condições e ocorrências para dar mais previsibilidade ao trajeto; a atualização e a cobertura dos dados ainda precisam ser validadas.
-- **Alternativas para rotas afetadas:** sugere outro caminho quando uma ocorrência compromete o trajeto planejado.
-- **Alertas agendados:** permite consultar ou receber informações sobre o transporte nos horários escolhidos pelo usuário.
-- **Navegação em estações:** orienta o passageiro dentro das estações, com opção de instruções em áudio.
-- **Acessibilidade:** informa condições relevantes, como a indisponibilidade de elevadores, para apoiar o planejamento do percurso.
-- **Clima e comércio:** oferece informações complementares, como chuva no destino e comércios de interesse no trajeto; disponibilidade e relevância devem ser validadas.
-- **Informação colaborativa com horário e fonte:** permite que passageiros relatem lotação e ocorrências, mostrando quando a informação foi atualizada e de onde veio.
-- **Comparação de custo e esforço do trajeto:** apresenta, além da duração e do conforto, fatores como tarifa, quantidade de baldeações e distância a pé.
-- **Rotas salvas para consulta sem conexão:** mantém informações essenciais de um trajeto previamente carregado para situações sem internet.
+- **Planejar trajetos:** busca rotas, considera o trajeto habitual, oferece comparação rápida e permite configurar avisos para a viagem. Isso ajuda o usuário a decidir antes de sair e ajustar a rotina aos dados disponíveis.
+- **Acompanhar e alertar:** apresenta o status das linhas e permite agendar alertas e configurar avisos sobre interrupções ou lotação. A atualização e a cobertura desses dados permanecem hipóteses a validar.
+- **Relatar e consultar situações:** permite informar lotação ou ocorrências e consultar relatos recentes de outros usuários ou neste dispositivo. Navegação acessível nas estações, clima no destino e comércios de interesse complementam o contexto da viagem.
